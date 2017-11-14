@@ -76,12 +76,53 @@ namespace MagickExample
 
 ## Temporary directory
 
-ImageMagick sometimes needs to write temporary files to the hard drive. The default folder for this is %TEMP% but the folder can be changed with the following code:
+ImageMagick sometimes needs to write temporary files to the hard drive. The default folder for this is `%TEMP%` but the folder can be changed with the following code:
 
 ```csharp
 MagickNET.SetTempDirectory(@"C:\MyProgram\MyTempFiles");
 ```
 
+
+## Examples
+
+Below here you can find some examples on how to use Magick.NET. Because Magick.NET comes with a xml documentation file IntelliSense will also provide you with some help on how to use Magick.NET.
+
+<ul>
+<li><a href="http://magick.codeplex.com/wikipage?title=Read%20image&amp;referringTitle=Documentation">Read image</a>
+<ul>
+<li>Read image </li><li>Read basic image information </li><li>Read image (with multiple layers/frames)</li></ul>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=Resize%20image&amp;referringTitle=Documentation">Resize image</a>
+<ul>
+<li>Resize animated gif </li><li>Resize to a fixed size</li></ul>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=Exception%20handling&amp;referringTitle=Documentation">Exception handling</a>
+<ul>
+<li>Exception handling </li><li>Obtain warning that occurred during read</li></ul>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=Convert%20image&amp;referringTitle=Documentation">Convert image</a>
+<ul>
+<li>Convert image from one format to another </li><li>Convert CMYK to RGB</li></ul>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=Combining%20images&amp;referringTitle=Documentation">Combining images</a>
+<ul>
+<li>Merge multiple images </li><li>Create animated gif</li></ul>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=Convert%20PDF&amp;referringTitle=Documentation">Convert PDF</a>
+<ul>
+<li>Convert PDF to multiple images </li><li>Convert PDF to one image </li><li>Create a PDF file from two images </li><li>Create a PDF file from a single image </li><li>Read a single page from a PDF file</li></ul>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=Read%20raw%20image%20from%20camera&amp;referringTitle=Documentation">Read raw image from camera</a>
+<ul>
+<li>Convert to CR2 to JPG</li></ul>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=Command%20line%20option%20-define&amp;referringTitle=Documentation">Command line option -define</a>
+<ul>
+<li>Command line option -define </li><li>Defines that need to be set before reading an image</li></ul>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=Using%20colors&amp;referringTitle=Documentation">Using colors</a>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=Watermark&amp;referringTitle=Documentation">Watermark</a>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=Exif%20data&amp;referringTitle=Documentation">Exif data</a>
+<ul>
+<li>Read exif data </li><li>Create thumbnail from exif data</li></ul>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=MagickScript&amp;referringTitle=Documentation">MagickScript</a>
+<ul>
+<li>What is MagickScript? </li><li>Reuse the same script </li><li>Read/Write events </li><li>Write multiple output files</li></ul>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=Lossless%20compression&amp;referringTitle=Documentation">Lossless compression</a>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=Detailed%20debug%20information&amp;referringTitle=Documentation">Detailed debug information</a>
+</li><li><a href="http://magick.codeplex.com/wikipage?title=Drawing&amp;referringTitle=Documentation">Drawing</a></li></ul>
 
 ## Magick.NET.Web
 
